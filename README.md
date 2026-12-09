@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://slava.social/">
-    <img src="https://slava.social/api/readme-card.png" width="100%" alt="yar2slav, listening right now on spotify">
+  <a href="https://slava.tg/">
+    <img src="https://slava.tg/api/readme-card.png" width="100%" alt="yar2slav, listening right now on spotify">
   </a>
 </p>
 
